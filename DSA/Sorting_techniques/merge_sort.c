@@ -30,19 +30,19 @@ void merge(int a[], int temp[], int left, int mid, int right){
 
 void mergeSort(int a[], int temp[], int left, int right){
 
-    if (left < right)
+    if (left < right)           //confirming it has atleast two elements
     {
         int mid = (left + right) / 2;
 
-        mergeSort(a, temp, left, mid);
-        mergeSort(a, temp, mid + 1, right);
+        mergeSort(a, temp, left, mid);              //1st half
+        mergeSort(a, temp, mid + 1, right);         //2nd half
 
         merge(a, temp, left, mid, right);
     }
 }
 
 int main(){
-    
+
     int n, i;
 
     printf("Enter number of elements: ");
@@ -51,16 +51,15 @@ int main(){
     int a[n], temp[n];
 
     printf("Enter elements: ");
-    for (i = 0; i < n; i++)
-    {
+    for (i = 0; i < n; i++){
         scanf("%d", &a[i]);
     }
 
     mergeSort(a, temp, 0, n - 1);
 
     printf("Sorted array: ");
-    for (i = 0; i < n; i++)
-    {
+
+    for (i = 0; i < n; i++){
         printf("%d ", a[i]);
     }
 
