@@ -7,8 +7,8 @@ public class Client2_1c {
     public static void main(String[] args) throws Exception {
 
         Socket s = new Socket("localhost", 5000);
-        DataInputStream in =
-            new DataInputStream(s.getInputStream());
+        
+        DataInputStream in =new DataInputStream(s.getInputStream());
 
         char ch = in.readChar();
         int num = in.readInt();
@@ -19,7 +19,7 @@ public class Client2_1c {
         System.out.println("Integer: " + num);
         System.out.println("Float: " + value);
 
-        in.close();
+        in.close(); 
         s.close();        
     }
 }

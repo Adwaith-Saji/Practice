@@ -6,8 +6,8 @@ public class Client1_1c {
     public static void main(String[] args) throws Exception {
 
         Socket s = new Socket("localhost", 5000);
-        Scanner sc = new Scanner(System.in);
 
+        Scanner sc = new Scanner(System.in);
         System.out.print("Enter character: ");
         char ch = sc.next().charAt(0);
 
@@ -24,7 +24,7 @@ public class Client1_1c {
         out.writeFloat(value);
         out.flush();
 
-        System.out.println("Data sent to server.");
+        System.out.println("Data sent to server."); 
 
         out.close();
         s.close();
