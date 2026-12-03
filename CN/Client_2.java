@@ -38,4 +38,4 @@ public class Client_2 {
         s.close();
     }
 }
-
+ 

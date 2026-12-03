@@ -34,13 +34,6 @@ class ClientHandler extends Thread {
     }
 }
 
-
-
-
-
-
-
-
 public class quizServer {
     public static void main(String[] args) throws Exception{
 
